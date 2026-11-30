@@ -97,12 +97,6 @@
   },
   {
     "org": "UPSC",
-    "title": "Recruitment cases kept on hold on account of Pending Litigations",
-    "detailLink": "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
-    "category": "vacancy"
-  },
-  {
-    "org": "UPSC",
     "title": "Online Recruitment Application (ORA)open_in_new",
     "detailLink": "https://upsconline.nic.in/",
     "category": "vacancy"
@@ -123,12 +117,6 @@
     "org": "UPSC",
     "title": "Marks Informationopen_in_new",
     "detailLink": "https://upsconline.gov.in/oramarks/vacancy_marks.php",
-    "category": "vacancy"
-  },
-  {
-    "org": "UPSC",
-    "title": "Recruitment cases kept on hold on account of Pending Litigations",
-    "detailLink": "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
     "category": "vacancy"
   },
   {
@@ -903,6 +891,18 @@
     "org": "UPPSC",
     "title": "{{'Tenders_HM' | translate }}",
     "detailLink": "https://uppsc.up.nic.in/FooterPages/Tenders",
+    "category": "vacancy"
+  },
+  {
+    "org": "UPSC",
+    "title": "Recruitment cases kept on hold on account of Pending Litigations",
+    "detailLink": "https://upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
+    "category": "vacancy"
+  },
+  {
+    "org": "UPSC",
+    "title": "Recruitment cases kept on hold on account of Pending Litigations",
+    "detailLink": "https://upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
     "category": "vacancy"
   },
   {
