@@ -529,12 +529,6 @@
   },
   {
     "org": "UPPSC",
-    "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..",
-    "detailLink": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
-    "category": "admit"
-  },
-  {
-    "org": "UPPSC",
     "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..",
     "detailLink": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Ruxenxa0FgCl",
     "category": "result"
@@ -565,12 +559,6 @@
   },
   {
     "org": "UPPSC",
-    "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..",
-    "detailLink": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rv13cFQp166b",
-    "category": "result"
-  },
-  {
-    "org": "UPPSC",
     "title": "RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/A..",
     "detailLink": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq47NrLLiwkPi",
     "category": "result"
@@ -583,12 +571,6 @@
   },
   {
     "org": "UPPSC",
-    "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, ..",
-    "detailLink": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnQ0/TjMEfCjKKsih8bLTaq",
-    "category": "vacancy"
-  },
-  {
-    "org": "UPPSC",
     "title": "UPPSC Exam Calendar 2026",
     "detailLink": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba",
     "category": "vacancy"
@@ -597,12 +579,6 @@
     "org": "UPPSC",
     "title": "{{'OTRNo_HM' | translate }}",
     "detailLink": "https://uppsc.up.nic.in/OTR_Section/OtrRedirect.aspx",
-    "category": "vacancy"
-  },
-  {
-    "org": "UPPSC",
-    "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....",
-    "detailLink": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
     "category": "vacancy"
   },
   {
@@ -625,6 +601,12 @@
   },
   {
     "org": "UPPSC",
+    "title": "{{'DownloadExamDistSlip_HM' | translate }}",
+    "detailLink": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+    "category": "vacancy"
+  },
+  {
+    "org": "UPPSC",
     "title": "{{'ViewAnswerKey_HM' | translate }}",
     "detailLink": "https://uppsc.up.nic.in/CandidatePages/Status/ViewAnswerKey.aspx?ID=5",
     "category": "answer"
@@ -633,12 +615,6 @@
     "org": "UPPSC",
     "title": "31 Dec2026NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPARTMENT UTTAR PRADESH, DENTAL SURGEON S-8/02",
     "detailLink": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagkIY3nIrO0zxAYQ8Jqy3+nN",
-    "category": "vacancy"
-  },
-  {
-    "org": "UPPSC",
-    "title": "20 Dec2026NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, CHIKITSA ADHIKARI (AYURVED) S-09/05",
-    "detailLink": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagnQ0/TjMEfCjAwR0kJ5346+",
     "category": "vacancy"
   },
   {
@@ -676,12 +652,6 @@
     "title": "15 Jan2027NOTICE REGARDING EMAIL-ID OF UPPSC...",
     "detailLink": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl",
     "category": "vacancy"
-  },
-  {
-    "org": "UPPSC",
-    "title": "20 Dec2026NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED:-20/12/20.....",
-    "detailLink": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdSKBHxcde6Zz",
-    "category": "admit"
   },
   {
     "org": "UPPSC",
@@ -778,6 +748,36 @@
     "title": "{{'Tenders_HM' | translate }}",
     "detailLink": "https://uppsc.up.nic.in/FooterPages/Tenders",
     "category": "vacancy"
+  },
+  {
+    "org": "UPPSC",
+    "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..",
+    "detailLink": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
+    "category": "admit"
+  },
+  {
+    "org": "UPPSC",
+    "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..",
+    "detailLink": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rv13cFQp166b",
+    "category": "result"
+  },
+  {
+    "org": "UPPSC",
+    "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, ..",
+    "detailLink": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnQ0/TjMEfCjKKsih8bLTaq",
+    "category": "vacancy"
+  },
+  {
+    "org": "UPPSC",
+    "title": "20 Dec2026NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH, CHIKITSA ADHIKARI (AYURVED) S-09/05",
+    "detailLink": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagnQ0/TjMEfCjAwR0kJ5346+",
+    "category": "vacancy"
+  },
+  {
+    "org": "UPPSC",
+    "title": "20 Dec2026NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED:-20/12/20.....",
+    "detailLink": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdSKBHxcde6Zz",
+    "category": "admit"
   },
   {
     "org": "UPPSC",
